@@ -13,6 +13,10 @@ URL = installer.GIT_URL
 
 
 class FixedInstallReferenceTests(unittest.TestCase):
+    def test_public_origin_matches_plugin_repository(self):
+        plugin = json.loads((ROOT / 'plugin.json').read_text())
+        self.assertEqual(installer.GIT_URL, plugin['repository'] + '.git')
+
     def test_discovery_inventory_includes_source_and_plugin_local_skills(self):
         lock=json.loads((ROOT/'skills.lock.json').read_text())['sources'][0]
         local=json.loads((ROOT/'plugin-local-skills.json').read_text())

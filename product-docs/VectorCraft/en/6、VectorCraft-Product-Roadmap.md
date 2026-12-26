@@ -39,3 +39,7 @@ Do not enter installable marketplaces before critical acceptance passes. Failed 
 **Created**: 2026-10-05
 **Updated**: 2026-10-05
 **Document status**: Ready for review; implementation status is governed by OpenSpec tasks and evidence.
+
+## Local host integration
+
+`0.2.4-dev.20261227.1` tracks ZCode 0.2.4. Check the root manifest and `zcode.lock.json` for identity. Hosts share the skill snapshot and use `ui/bootstrap.mjs` to load the pinned editor. Host acceptance and production releases are tracked separately.

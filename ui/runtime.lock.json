@@ -1,7 +1,7 @@
 {
   "name": "vectorcraft",
-  "version": "0.1.0-dev.20261111.1",
-  "url": "https://github.com/full-aigc-plugins/vectorcraft-plugin/releases/download/v0.1.0-dev.20261019.1/vectorcraft-runtime.tgz",
+  "version": "0.2.4-dev.20261227.1",
+  "url": "https://github.com/full-work-plugins/vectorcraft-plugin/releases/download/v0.1.0-dev.20261019.1/vectorcraft-runtime.tgz",
   "sha256": "71243e271394638cc88bc3e36f228ea8e280ad195827b39d9fefbcceaa14b579",
   "files": {
     "adapter.mjs": "3ef6261d95738ca9b24e3673768c226e7c738c45af503efb93cd6c33df54ba86",

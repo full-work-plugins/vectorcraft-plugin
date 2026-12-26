@@ -14,7 +14,7 @@ import time
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[2]
-REPOSITORY = 'full-aigc-plugins/vectorcraft-plugin'
+REPOSITORY = 'full-work-plugins/vectorcraft-plugin'
 GIT_URL = 'https://github.com/'+REPOSITORY+'.git'
 
 

@@ -1,13 +1,13 @@
 {
   "name": "vectorcraft",
-  "version": "0.1.0-dev.20261111.1",
+  "version": "0.2.4-dev.20261227.1",
   "description": "标志、图标集、信息图与 SVG 清理，多画板变体，导出 SVG/PDF/PNG 且路径可编辑。",
   "author": {
-    "name": "Full AIGC Plugins",
-    "url": "https://github.com/full-aigc-plugins"
+    "name": "PartMe.AI",
+    "url": "https://github.com/full-work-plugins"
   },
-  "homepage": "https://github.com/full-aigc-plugins/vectorcraft-plugin",
-  "repository": "https://github.com/full-aigc-plugins/vectorcraft-plugin",
+  "homepage": "https://github.com/full-work-plugins/vectorcraft-plugin",
+  "repository": "https://github.com/full-work-plugins/vectorcraft-plugin",
   "license": "Apache-2.0",
   "keywords": [
     "agent-plugin",
@@ -51,5 +51,9 @@
       }
     ]
   },
-  "commands": "commands"
+  "commands": "commands",
+  "description_i18n": {
+    "en": "VectorCraft vector illustration in a ZCode panel, with workspace file opening and host-mediated exports.",
+    "zh-CN": "在 ZCode 面板中使用 VectorCraft 进行矢量绘图，支持打开工作区文件和通过宿主保存导出。"
+  }
 }

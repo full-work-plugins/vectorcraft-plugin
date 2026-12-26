@@ -20,7 +20,7 @@ For creators who need editable deliverables, repeatable revisions and cross-tool
 | :--- | :--- |
 | Product | VectorCraft |
 | Plugin ID | vectorcraft |
-| Repository | full-aigc-plugins/vectorcraft-plugin |
+| Repository | full-work-plugins/vectorcraft-plugin |
 | Skills source (planned) | full-aigc-skills/vectorcraft-skills |
 | Native deliverable | .vectorcraft |
 | Current stage | documentation-baseline |

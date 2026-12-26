@@ -20,7 +20,7 @@ VectorCraft: 可编辑矢量品牌资产与多画板设计.
 | :--- | :--- |
 | Product | VectorCraft |
 | Plugin ID | vectorcraft |
-| Repository | full-aigc-plugins/vectorcraft-plugin |
+| Repository | full-work-plugins/vectorcraft-plugin |
 | Skills source (planned) | full-aigc-skills/vectorcraft-skills |
 | Native deliverable | .vectorcraft |
 | Current stage | documentation-baseline |

@@ -135,3 +135,7 @@ Technical-review write increment: freeze request data and write roots before dec
 
 
 Ledger backup/read increment: VACUUM INTO writes a random host-private staging directory,then validates schema/digest and publishes an exclusive readonly400,fsynced backup through safe descriptors. The final digest is checked inside the frozen backup root. Cleanup ownership starts after exclusive directory creation;cleanup failures close the connection and stop migration. Ledger verification hashes only within the task frozen output. One external backup write and two external verification reads are fixed;11 targeted tests and176 Node cases pass,including real SQLite v1/v2,committed uncheckpointed WAL,budgets and runtime selection. Actual native revision/four-attempt stop passes on fresh schema3;this is not a legacy native-state migration. Primary database/SQLite scratch paths,launch boundaries,host secret references and fixed distribution remain open;7.4–7.6 stay unchecked,121/127 tasks complete,6 open. [Evidence](../../../docs/evidence/vectorcraft-permissions-backup-write-candidate64-20261009.json).
+
+## Local host integration
+
+`0.2.4-dev.20261227.1` tracks ZCode 0.2.4. Check the root manifest and `zcode.lock.json` for identity. Hosts share the skill snapshot and use `ui/bootstrap.mjs` to load the pinned editor. Host acceptance and production releases are tracked separately.

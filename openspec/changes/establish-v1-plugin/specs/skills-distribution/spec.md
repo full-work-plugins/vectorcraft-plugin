@@ -50,6 +50,10 @@
 
 专业技能 SHALL 通过公开 CLI 接口运行；单独安装时不得依赖插件私有路径；ArtCraft 技能 SHALL 明确声明编排运行时依赖。
 
+#### Scenario: ZCode 来源版本与多宿主分发
+- **WHEN** 根据 ZCode 已提交的市场条目更新插件
+- **THEN** 源码包 SHALL 记录上游提交、路径及原始版本，独立开发版在 Codex、ZCode、Kimi、Antigravity、Claude 和其他本地适配器中保持同一身份。各入口复用相同的技能和校验过的 MCP 启动器。宿主实测、运行包版本与公开发布分别核验，不改写旧验收结果。
+
 #### Scenario: VC-SK-002-P 合同条件满足
 
 - **WHEN** 请求满足本需求的来源、输入、状态和证据条件

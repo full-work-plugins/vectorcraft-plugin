@@ -55,3 +55,7 @@ flowchart LR
   D --> E[Technical decoder]
   C -->|Outside root or identity changed| F[Refuse before external bytes]
 ```
+
+## 本地宿主适配
+
+`0.2.4-dev.20261227.1` 跟踪 ZCode 0.2.4。以根清单和 `zcode.lock.json` 核对身份。各宿主共享技能快照，通过 `ui/bootstrap.mjs` 加载固定摘要的编辑器。真实宿主验收与正式发布单独记录。
