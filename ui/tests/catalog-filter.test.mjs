@@ -28,6 +28,24 @@ test('filter wins over query and full detail remains available',async()=>{
  const result=await callDiscoveryTool({name:'list_commands',arguments:{filter:'graph.create',query:'path.'}},async()=>({content:[{type:'text',text:JSON.stringify(rows)}]}));
  const list=JSON.parse(result.content[0].text);assert.equal(list.length,1);assert.equal(list[0].params,'{rows}');
 });
+test('filters the native list_commands envelope and recounts the remaining commands',async()=>{
+ const backend={count:rows.length,commands:rows,source:'editor'};
+ const other={type:'text',text:'unchanged'};
+ const call=async()=>({content:[{type:'text',text:JSON.stringify(backend)},other]});
+ const result=await callDiscoveryTool({name:'list_commands',arguments:{menu:'object > path',query:'reverse',brief:true}},call);
+ assert.deepEqual(JSON.parse(result.content[0].text),{
+  source:'editor',count:1,commands:[{id:'path.reverse',label:'Reverse',menu:['Object','Path'],enabled:false}],
+ });
+ assert.equal(result.content[1],other);
+ const empty=await callDiscoveryTool({name:'list_commands',arguments:{query:'absent'}},call);
+ assert.deepEqual(JSON.parse(empty.content[0].text),{source:'editor',count:0,commands:[]});
+ assert.equal(backend.commands[2].params,'{}');
+});
+test('rejects malformed list_commands envelopes and keeps command_list array-only',async()=>{
+ for(const [name,value] of [['list_commands',{count:0,commands:{}}],['list_commands',null],['command_list',{count:3,commands:rows}]]){
+  await assert.rejects(()=>callDiscoveryTool({name},async()=>({content:[{type:'text',text:JSON.stringify(value)}]})),/catalog/i);
+ }
+});
 test('does not hide backend failures or accept malformed catalogs',async()=>{
  const failed={isError:true,content:[{type:'text',text:'editor unavailable'}]};
  assert.equal(await callDiscoveryTool({name:'command_list',arguments:{}},async()=>failed),failed);

@@ -20,7 +20,10 @@ export async function callDiscoveryTool(params, call) {
  if (result.isError) return result;
  const index = result.content?.findIndex(item=>item.type==='text');
  if (index === undefined || index < 0) throw Error('Command catalog has no text result');
- const rows = JSON.parse(result.content[index].text);
+ const catalog = JSON.parse(result.content[index].text);
+ // 面板的 list_commands 返回带计数的对象，旧版引擎也可能直接返回数组。
+ const wrapped = params.name === 'list_commands' && !Array.isArray(catalog);
+ const rows = wrapped ? catalog?.commands : catalog;
  if (!Array.isArray(rows)) throw Error('Command catalog must be an array');
  const filtered = rows.filter(row=>{
   const path = Array.isArray(row.menu) ? row.menu.join(' > ') : '';
@@ -31,5 +34,6 @@ export async function callDiscoveryTool(params, call) {
   const {params:omitted, ...summary} = row;
   return summary;
  });
- return {...result,content:result.content.map((item,i)=>i===index ? {...item,text:JSON.stringify(filtered)} : item)};
+ const output = wrapped ? {...catalog,count:filtered.length,commands:filtered} : filtered;
+ return {...result,content:result.content.map((item,i)=>i===index ? {...item,text:JSON.stringify(output)} : item)};
 }

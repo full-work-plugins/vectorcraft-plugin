@@ -58,4 +58,4 @@ flowchart LR
 
 ## Local host integration
 
-`0.2.4-dev.20261227.2` tracks ZCode 0.2.4. Check the root manifest and `zcode.lock.json` for identity. Hosts share the skill snapshot and use `ui/bootstrap.mjs` to load the pinned editor. Host acceptance and production releases are tracked separately.
+`0.2.4-dev.20261227.3` tracks ZCode 0.2.4. Check the root manifest and `zcode.lock.json` for identity. Hosts share the skill snapshot and use `ui/bootstrap.mjs` to load the pinned editor. Host acceptance and production releases are tracked separately.
