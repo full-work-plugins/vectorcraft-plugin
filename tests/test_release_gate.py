@@ -28,11 +28,17 @@ class ReleaseGateTests(unittest.TestCase):
   # 正向单元夹具使用被验收发布的完整技能源字节，不将新44载荷写入旧43身份。
   source=json.loads((self.root/'skills.lock.json').read_text())['sources'][0]
   for name,digest in source['sha256'].items():
-   candidates=[ROOT/'skills'/name,ROOT/'docs/evidence/pre-permissions-identity/skills'/name]
-   existing=[path for path in candidates if path.is_dir() and self.m.tree_digest(path)==digest]
-   # 收敛后新快照目录即当前字节；历史快照仅当摘要一致时回退。
-   original=existing[0] if existing else ROOT/'skills'/name
-   shutil.copytree(original,self.root/'skills'/name,dirs_exist_ok=True)
+   # dev.47 的验收固定到当时的文件集。只保存发生变化的原文件，其余复用逐树校验的相同字节。
+   previous=ROOT/'docs/evidence/pre-harness-convergence-identity/16818741'
+   entries=json.loads((previous/'skills-inventory.json').read_text())[name]
+   for relative in entries:
+    self.assertFalse(Path(relative).is_absolute() or '..' in Path(relative).parts)
+    original=previous/'skills'/name/relative
+    if not original.is_file():original=ROOT/'skills'/name/relative
+    target=self.root/'skills'/name/relative
+    target.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(original,target)
+   self.assertEqual(self.m.tree_digest(self.root/'skills'/name),digest)
  def write(self,name,value):
   p=self.root/name;p.write_text(json.dumps(value));self.bundle['fingerprints'][name]=hashlib.sha256(p.read_bytes()).hexdigest();(self.root/'docs/release-evidence.json').write_text(json.dumps(self.bundle))
  def assess(self):

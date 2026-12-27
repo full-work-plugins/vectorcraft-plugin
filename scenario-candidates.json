@@ -4,14 +4,14 @@
   "skills": [
     {
       "name": "vectorcraft-editor",
-      "sha256": "1c11185cf6cc1a08a2d7a2387425f1ea274539ec03f2300baac6c0f5a185710f",
+      "sha256": "3bc69229273b8198dffb623a295a56957f795326b1a62036c1ccbe548dd14ee8",
       "files": {
         "SKILL.md": "1c11185cf6cc1a08a2d7a2387425f1ea274539ec03f2300baac6c0f5a185710f"
       }
     },
     {
       "name": "vectorcraft-logo-system",
-      "sha256": "25ade16ad9baf65bc0e06d1f252b55dd327982d6a0bef274696c988ba01c69f4",
+      "sha256": "aa24c53ea090dac2b5ae81d3ac9781b8819f01b1bc61a540d4416ca2c12feeba",
       "files": {
         "SKILL.md": "25ade16ad9baf65bc0e06d1f252b55dd327982d6a0bef274696c988ba01c69f4",
         "references/craft-command-evidence.json": "452def8c4840de844105028d0d09387f8e0cabe474f976033cdef8df15fa5dd7",
@@ -22,7 +22,7 @@
     },
     {
       "name": "vectorcraft-icon-set",
-      "sha256": "64de9cd56b6fdf93ead153bc11535d2294c2c162441a0ab80e6cfb9237a955b4",
+      "sha256": "278a3fc0c66c91ad17c2a176cdc18c9210ae186dfaecca3b1b7322f91d71ea2b",
       "files": {
         "SKILL.md": "64de9cd56b6fdf93ead153bc11535d2294c2c162441a0ab80e6cfb9237a955b4",
         "references/craft-command-evidence.json": "28412cc0f0433aa81efbdaa21837318549396e013367ce8ee8f21bb40033fa4c",
@@ -33,7 +33,7 @@
     },
     {
       "name": "vectorcraft-infographic",
-      "sha256": "26236684da3305f08ca3aab90f7f39bb6af937dced5507a3c85af843753a4f35",
+      "sha256": "dfe085b456efae9fd24b2c8708e0d78cfb114cea68c4e8afa9f3f175f831aff4",
       "files": {
         "SKILL.md": "26236684da3305f08ca3aab90f7f39bb6af937dced5507a3c85af843753a4f35",
         "references/craft-command-evidence.json": "58f8f4eed2fb0ea6dcdfff2a8aec17cdbacd0a96aadb825f4e3b15b940bb901b",
@@ -44,7 +44,7 @@
     },
     {
       "name": "vectorcraft-trace-artwork",
-      "sha256": "4364f678fb515724bd9e928816f0b4c47f7f695fc83fd7f12d1237c2e6eb4b0c",
+      "sha256": "7143d5edc3897f2794162a560e8d384914fdd9e4c1ec0577171aa9a1947a732a",
       "files": {
         "SKILL.md": "4364f678fb515724bd9e928816f0b4c47f7f695fc83fd7f12d1237c2e6eb4b0c",
         "references/craft-command-evidence.json": "c8f3dca10c50698602dfd94173eced737f49a250a8889dc386cc1d7d1c56d8b5",
@@ -55,7 +55,7 @@
     },
     {
       "name": "vectorcraft-editable-chart",
-      "sha256": "acf78032fcdfc8f5ea05b07ecf317863c9c74dc774205f8a8fea10b70e9f5c3b",
+      "sha256": "330014c05452ed63a16f45d235c453af2635f6d73800e12fc628374d226b2306",
       "files": {
         "SKILL.md": "acf78032fcdfc8f5ea05b07ecf317863c9c74dc774205f8a8fea10b70e9f5c3b",
         "references/craft-command-evidence.json": "ef17bcd29a107952220bea6356fc9fd4af724378093f6e1fcf312a0dd55896ec",
@@ -66,7 +66,7 @@
     },
     {
       "name": "vectorcraft-svg-cleanup",
-      "sha256": "fac7b6425163a8e8ca33a385bb8b69a57eb10927b0c7767c769957f45b2a52f9",
+      "sha256": "0c2803997f3e3f695d5ab658591c5ad26c4ef668a2c5b09e8a6b5609c3637c3f",
       "files": {
         "SKILL.md": "fac7b6425163a8e8ca33a385bb8b69a57eb10927b0c7767c769957f45b2a52f9",
         "references/craft-command-evidence.json": "04a7213e3623746f8eb383ac10483f05d35e776263ced349958005eadbcb2fe4",
@@ -77,7 +77,7 @@
     },
     {
       "name": "vectorcraft-scenario-playbooks",
-      "sha256": "5a375563988d97115b497cd4f39aca74fb35388b87a6a739a0b597eda09d7232",
+      "sha256": "35b84a2e0b13656343d44c3b982b8b0575ee924e521820037ed0bd0a31301d49",
       "files": {
         "SKILL.md": "5a375563988d97115b497cd4f39aca74fb35388b87a6a739a0b597eda09d7232",
         "references/command-evidence.json": "382d334e69df65ec11ea1c2497ed466d53c2001ee41b3e1fdccb69e6259d55f7",
@@ -92,7 +92,7 @@
     },
     {
       "name": "vectorcraft-clipped-illustration",
-      "sha256": "1a25eb638e0199c7fbd783e5ffccaaf87165cf827a13bed732665a3eb7467bef",
+      "sha256": "4a612970f4b02ca44061a7d60e2742aeccd6a513018947d663d894d057b15957",
       "files": {
         "SKILL.md": "1a25eb638e0199c7fbd783e5ffccaaf87165cf827a13bed732665a3eb7467bef",
         "references/craft-command-evidence.json": "b50f5566f3a00887663054d270596121707764a830ef947bf3f48b7bf1147d98",
@@ -103,7 +103,7 @@
     },
     {
       "name": "vectorcraft-sticker-grid",
-      "sha256": "da288a394074b9a6a60c7fdd3538ace001fd993eda03e77267145fc734312f17",
+      "sha256": "580a363475c57b56c79150208af171de3b8101e21e9519cb685e5e0dfc1534d8",
       "files": {
         "SKILL.md": "da288a394074b9a6a60c7fdd3538ace001fd993eda03e77267145fc734312f17",
         "references/craft-command-evidence.json": "1865509aeaf77e4c19019a66c568d31c4bb75e67cc68af8e89aa54978aea9acb",
@@ -114,7 +114,7 @@
     },
     {
       "name": "vectorcraft-sticker-offset-border",
-      "sha256": "17bf1653c3aada8ce05644114a9ceed14fb9e03de0bf3253d0425f0d050e5050",
+      "sha256": "2496c1e77f4a718f1810b8c18f9b14c007221d2aa49849b60eabc149e51a6d98",
       "files": {
         "SKILL.md": "17bf1653c3aada8ce05644114a9ceed14fb9e03de0bf3253d0425f0d050e5050",
         "references/craft-command-evidence.json": "f4da45ad804a4590d6896cb39463610438d96f4d650971a4a2c36deecedc9e34",

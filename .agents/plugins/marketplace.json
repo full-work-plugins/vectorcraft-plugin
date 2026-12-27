@@ -9,21 +9,21 @@
       "source": {
         "source": "url",
         "url": "https://github.com/full-work-plugins/vectorcraft-plugin.git",
-        "ref": "v0.2.4-dev.20261227.1"
+        "ref": "v0.2.4-dev.20261227.2"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_USE"
       },
       "category": "Creativity",
-      "version": "0.2.4-dev.20261227.1",
+      "version": "0.2.4-dev.20261227.2",
       "description": "Logos, icon sets, infographics, SVG cleanup and multi-artboard variants. Exports SVG, PDF and PNG with editable paths.",
       "interface": {
         "displayName": "VectorCraft（矢量设计）",
         "shortDescription": "Logos, icons, infographics and SVG cleanup into editable vector projects",
-        "logo": "https://cdn.jsdelivr.net/gh/full-work-plugins/vectorcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png"
+        "logo": "https://cdn.jsdelivr.net/gh/full-work-plugins/vectorcraft-plugin@v0.2.4-dev.20261227.2/assets/official-logo.png"
       },
-      "icon": "https://cdn.jsdelivr.net/gh/full-work-plugins/vectorcraft-plugin@v0.2.4-dev.20261227.1/assets/official-logo.png",
+      "icon": "https://cdn.jsdelivr.net/gh/full-work-plugins/vectorcraft-plugin@v0.2.4-dev.20261227.2/assets/official-logo.png",
       "line": "full-work",
       "componentTypes": [
         "ui"
