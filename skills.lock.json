@@ -4,8 +4,8 @@
     {
       "package": "vectorcraft-skills",
       "repo": "https://github.com/full-aigc-skills/vectorcraft-skills.git",
-      "ref": "v0.1.0-dev.48",
-      "sha": "a8a2d435cdbb29699d42e968a51b31b94c86c22f",
+      "ref": "v0.1.0-dev.49",
+      "sha": "213549e459c87b0a71c595fdf3f9280fe317440f",
       "skills": [
         "vectorcraft-use",
         "vectorcraft-cli",
@@ -25,18 +25,18 @@
       "dest": "skills/",
       "sha256": {
         "vectorcraft-use": "10119449b7b062e7ef449c9df12cb7e4efd20e039ec40fc49780c679b90974f4",
-        "vectorcraft-cli": "cdce3e302125a8267476a2e1a75b5172c6d24ebc1729de7b5edb8b29506efdb0",
-        "vectorcraft-cli-setup": "69c762e39f88159f53880b9c4b2736af08eed8de28510f5cebfc658136db7cbc",
-        "vectorcraft-cli-project": "9033425e40f74c41290685977d6e8f9c715db2c8f78db5e3a761089b0cee999e",
-        "vectorcraft-cli-paths": "eb4ca2d8f6995053a98300b30b00cdb2699fb8f88c7b3a7694ea839abfa846f1",
-        "vectorcraft-cli-shapes": "80cacfe053813dedc9437f04cd141c50de1379deddf79f2e519c4a05855907de",
-        "vectorcraft-cli-boolean": "7109d5033add8bedd8df4a84cdcc3ad9546202172f224df0124ceffd108d490a",
-        "vectorcraft-cli-text": "d0af9afd1ab2230d55c5510ea3cb7cb9f7b176d328ec38d8c59d049cc02266ad",
-        "vectorcraft-cli-appearance": "a4c7c124da6e0b98ea0bf894d6a7a24bfadde61089ac586a0fa076df91e68e7a",
-        "vectorcraft-cli-artboards": "c49fab8fdc71481b0b6d98529035c1fb48166b1eeb0823ff382de79d378f97c9",
-        "vectorcraft-cli-assets": "c569589c19d846cb69494698a09725387570b878a3667edc1b27c97dafce2bd4",
-        "vectorcraft-cli-export": "664623184b7f3b1b3eb39cae46294a47cf84a6f717f876555587edf45ae2f7a7",
-        "vectorcraft-cli-selection": "5885e479dd8e12ada0a88bec33cc7558d5b4e81585d0e57bdb5d5eebafa123a3",
+        "vectorcraft-cli": "53279308f56d14d8e9dc06c4fa4c305cc5fd50470ebf879168e48e01b8d7040a",
+        "vectorcraft-cli-setup": "525a053cc0da984dde1279d9e2309c6b8cfc58b28c9b92c48161429910849843",
+        "vectorcraft-cli-project": "fd9f24e34368d7a0c1a07a64bd3b0e319896208c817208b716b84ab53c2979a4",
+        "vectorcraft-cli-paths": "1bf1fd0b6e1f61ac396e7bd58d44e38e327f446e22870acc6d38c8ab32306579",
+        "vectorcraft-cli-shapes": "e1a976fed2683efd4e8c5a42f929a0dd8072630f90e8dd508dfe93677e40ed3e",
+        "vectorcraft-cli-boolean": "0c840724fc6b6106b21b4ef0a9e561652164a9c8011bc9cb3d7157d4aeddbbdf",
+        "vectorcraft-cli-text": "9187aad8ce13151f8bedd46529f209eef2aefc35adf7d5e9adf63dad9d27b7ea",
+        "vectorcraft-cli-appearance": "293f314473f718b9c3b519f9096de65eee171c403d47d9ff2f01ca2c36d939b1",
+        "vectorcraft-cli-artboards": "7e4534561d78e4dac58f8581f1411d2a27102640fc1cb6412a37648897fe0595",
+        "vectorcraft-cli-assets": "7afc0f2124397911b2a3bc891e61cee1af73e0836ac33103a227d73e26502a16",
+        "vectorcraft-cli-export": "9500bd9998c79b73c3c60bd290d259ad5912748aac3eb260a9e1ac61ef1d799f",
+        "vectorcraft-cli-selection": "b9e5fce29d6fa7e9de325575788ed746c051a91cbda892a7fc36314ae2a820d4",
         "vectorcraft-harness": "083d01ff383bb568a44f285392052b33700b27e82233f79eb5df24f3918883c1"
       }
     }

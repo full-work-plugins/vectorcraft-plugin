@@ -21,6 +21,6 @@
   "sourceOfTruth": "independent skills repository",
   "packaging": "immutable vendored snapshot with tag, commit and whole-tree checksums",
   "suiteManifest": "https://github.com/full-aigc-skills/vectorcraft-skills/blob/v0.1.0-dev.47/skill-suite.json",
-  "sourceRef": "v0.1.0-dev.48",
-  "sourceSha": "a8a2d435cdbb29699d42e968a51b31b94c86c22f"
+  "sourceRef": "v0.1.0-dev.49",
+  "sourceSha": "213549e459c87b0a71c595fdf3f9280fe317440f"
 }
