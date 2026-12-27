@@ -6,17 +6,31 @@
       "name": "vectorcraft-editor",
       "sha256": "3bc69229273b8198dffb623a295a56957f795326b1a62036c1ccbe548dd14ee8",
       "files": {
-        "SKILL.md": "1c11185cf6cc1a08a2d7a2387425f1ea274539ec03f2300baac6c0f5a185710f"
+        "SKILL.md": "3bc69229273b8198dffb623a295a56957f795326b1a62036c1ccbe548dd14ee8",
+        "examples/correction.json": "5d24cd6fc3f42ce5b58de4da7bfd6192d045b44b8631e685b73520adbf4c1b56",
+        "examples/diagnosis.json": "8acada02d6223474ab513370d008f0059156ecfd0560a46bd708c17d5e143551",
+        "examples/handover.json": "de7d7272795057dc4c00ecff8436fe9158b5afdf7d41615dcf0a63568f906b4e",
+        "examples/recovery.json": "428d58b5476cfc48ceb70e53f42a310f380871e56be6b86dda4987232481bcc0",
+        "examples/review.json": "569f1ce8433215d7a5e0120766d3b5602d445fd48b1b54f0a026cde2fb385186",
+        "references/anti-patterns.md": "9d0cd7b1984bfcf91f7b9c8b7b8675dbd43518235ebbb75645fa24a108f09980",
+        "references/faq-deep.md": "cf00642b693f454b8710c5b9599896fb10142c922e21ca189eb52912551b9f59"
       }
     },
     {
       "name": "vectorcraft-logo-system",
       "sha256": "aa24c53ea090dac2b5ae81d3ac9781b8819f01b1bc61a540d4416ca2c12feeba",
       "files": {
-        "SKILL.md": "25ade16ad9baf65bc0e06d1f252b55dd327982d6a0bef274696c988ba01c69f4",
+        "SKILL.md": "aa24c53ea090dac2b5ae81d3ac9781b8819f01b1bc61a540d4416ca2c12feeba",
+        "examples/correction.json": "fdaa7536bf6ededdc9f8c1399f3b210d39d7345df3f835cdc7e1e03e90adcce7",
+        "examples/diagnosis.json": "9351ca3717e07c79807d13475bcb80183095fc24b475561135d37008a94dc630",
+        "examples/handover.json": "fe0f9772954105e782cff1739f06a7a1502c557e98a52a8a018f975ed27ac992",
+        "examples/recovery.json": "cbc8f71a8d66d544271823988cbe8019b5a5b26ecf1a9be1d28d09508d8a33f7",
+        "examples/review.json": "541f7d543b78dd215d244473b0c592958a210a1731abce353229b051ecbf28a1",
+        "references/anti-patterns.md": "b38d5d49370c22806f9ca0d1285c13e66faf959a2ce6bfd642b645d48eb93f50",
         "references/craft-command-evidence.json": "452def8c4840de844105028d0d09387f8e0cabe474f976033cdef8df15fa5dd7",
         "references/craft-methods.md": "e506b5a9610ba24e5c1d9db92ba4fde6cdca6c5f8ab3b442f77d2eaec6864fdd",
         "references/craft-steps.json": "a9e24a1036f6f6ffa8cffe49e5fd56fd5ddeb1934ace442dc7274efa4643e83a",
+        "references/faq-deep.md": "3051a3110a3a63915f5723e89db55e64ff1a9dc8fc6fa2136c826e015cb2c1f8",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -24,10 +38,17 @@
       "name": "vectorcraft-icon-set",
       "sha256": "278a3fc0c66c91ad17c2a176cdc18c9210ae186dfaecca3b1b7322f91d71ea2b",
       "files": {
-        "SKILL.md": "64de9cd56b6fdf93ead153bc11535d2294c2c162441a0ab80e6cfb9237a955b4",
+        "SKILL.md": "278a3fc0c66c91ad17c2a176cdc18c9210ae186dfaecca3b1b7322f91d71ea2b",
+        "examples/correction.json": "e07167417d83acddff08af52e35025fcad39586f60d5d93e2feecdda1234465b",
+        "examples/diagnosis.json": "089a133d3875c0801d6eabff1ea83002543853fabe99e420ef22ccfb74d5b341",
+        "examples/handover.json": "7468c553374b0d8f87471a6b2b105c17edee07783c6af3ded8cf25ec10da0d6a",
+        "examples/recovery.json": "b05beffd4a399fde4f85883f343a226e5ee54c50456d07a3a1d1874946d3c292",
+        "examples/review.json": "9d979de805afd460c85e65c989c53943f36e37d24dfbf39fe7a0bd0508f10be9",
+        "references/anti-patterns.md": "74ac893472f21bc62f5c9e08d7817b3858edd9cddece4470c1e885c6f2c684d8",
         "references/craft-command-evidence.json": "28412cc0f0433aa81efbdaa21837318549396e013367ce8ee8f21bb40033fa4c",
         "references/craft-methods.md": "f3bbe3bad6ceaa0e0eef44d89b783b39fc944b82e802a7156b3def277bd2e044",
         "references/craft-steps.json": "7e6ac9c12e6bb072bc6128b912f9f40dd2360291c6322e0f48e3ad863aa5f266",
+        "references/faq-deep.md": "835afaa7c4b7ee9c5254b02669a7a9acddb87bfdc645be2c9ab7bd1d5aaec0ff",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -35,10 +56,17 @@
       "name": "vectorcraft-infographic",
       "sha256": "dfe085b456efae9fd24b2c8708e0d78cfb114cea68c4e8afa9f3f175f831aff4",
       "files": {
-        "SKILL.md": "26236684da3305f08ca3aab90f7f39bb6af937dced5507a3c85af843753a4f35",
+        "SKILL.md": "dfe085b456efae9fd24b2c8708e0d78cfb114cea68c4e8afa9f3f175f831aff4",
+        "examples/correction.json": "a27c77f2a5de311bc6aef50b516aa5449a8efff776c5a1b77d287b521e7bf5ce",
+        "examples/diagnosis.json": "935d2bfdf707ca07965a1bde5ca66ac443d23c7f12724b0da8da6be5b4074a4b",
+        "examples/handover.json": "f692366129faf908529eb07e70e1c09a7150f361d89c89859399fadba950ec6c",
+        "examples/recovery.json": "6e4c12e1dec6c2bdb6871479e564866caf5020b89dc087b890040e9994e850be",
+        "examples/review.json": "f3be74bba2fe1d164cf2f88a0fdfa1b2e73e73988d43e2bf37819be45cc3b3ec",
+        "references/anti-patterns.md": "0a9aec2c8dd526496e0e6e314bb5a33047c7e1e1209b1a12676111fe91e9ef3d",
         "references/craft-command-evidence.json": "58f8f4eed2fb0ea6dcdfff2a8aec17cdbacd0a96aadb825f4e3b15b940bb901b",
         "references/craft-methods.md": "c4ffc9f7d88f1c5282fc08f40db5335545e4128a03f072284a666e25c4844493",
         "references/craft-steps.json": "0cf847828511c0fd4ba53a34df3d0748d0030f9c15ae55f39893f62a97953cf5",
+        "references/faq-deep.md": "6bda6ee199e2b3d6ee3146c6b64230c2e0db9587c505878cb14e4353bfa39136",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -46,10 +74,17 @@
       "name": "vectorcraft-trace-artwork",
       "sha256": "7143d5edc3897f2794162a560e8d384914fdd9e4c1ec0577171aa9a1947a732a",
       "files": {
-        "SKILL.md": "4364f678fb515724bd9e928816f0b4c47f7f695fc83fd7f12d1237c2e6eb4b0c",
+        "SKILL.md": "7143d5edc3897f2794162a560e8d384914fdd9e4c1ec0577171aa9a1947a732a",
+        "examples/correction.json": "082b7e83cb0f45eeeceed834674903bf762b2c0ba693a33a7f08cc9b8ab4d9fa",
+        "examples/diagnosis.json": "d02582c406a2427acd7c6e87e0f5c8208df5d043487ee7a034c36c75fcc9ccbe",
+        "examples/handover.json": "30bcb09fed0993ab5cd7cc1af7aefa7f581697e5ffae9bde2433e7ff9db50282",
+        "examples/recovery.json": "f6a6f7ae89e67ea73e3cb7494d6fab5559ce1c38ddac6ecf5345492fe9b2a34a",
+        "examples/review.json": "4aa4433c391d02d5de03b2b1d0cf26f66020b504ab7b8113f63b672e65268028",
+        "references/anti-patterns.md": "3c1d5c484ee974e0727927d5c46009796d4ce1d41a632bf44eb99d8d316252a3",
         "references/craft-command-evidence.json": "c8f3dca10c50698602dfd94173eced737f49a250a8889dc386cc1d7d1c56d8b5",
         "references/craft-methods.md": "5622cab8f2f902e397259f3cae09955d31a2ce31ffe141c8081450f66531148b",
         "references/craft-steps.json": "11df336dfee36b906ed1992b88ea974a59a6a27f6265843a3e85d41e833f911c",
+        "references/faq-deep.md": "2176a101b5d7ed708ad856e1a605af48355a6fffbbddabc0bd292ba104271e4a",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -57,10 +92,17 @@
       "name": "vectorcraft-editable-chart",
       "sha256": "330014c05452ed63a16f45d235c453af2635f6d73800e12fc628374d226b2306",
       "files": {
-        "SKILL.md": "acf78032fcdfc8f5ea05b07ecf317863c9c74dc774205f8a8fea10b70e9f5c3b",
+        "SKILL.md": "330014c05452ed63a16f45d235c453af2635f6d73800e12fc628374d226b2306",
+        "examples/correction.json": "b5bef94e687c56a60a0a4c00d91dd6626218f62e565e394c89f6d116255e209c",
+        "examples/diagnosis.json": "a5d68662fcccabb8bf46820473607cdb4413dc71ba27ee90cd1bd876174ae5b0",
+        "examples/handover.json": "a10f5bb439c023bea9f3211ee4bade81f1740b94602496c08f83bc9f5767314b",
+        "examples/recovery.json": "ef39c0b0802ea6ff195782c512085cfa0101336bf9a41f66d4eef31517c9b76f",
+        "examples/review.json": "746666080278c5475a86750a3bf157925b53da01e7541bebd45eca622125e0b0",
+        "references/anti-patterns.md": "351051bb293fa0069ee3c270f84dc0321da18563ee88c074a40a43ee88385e4b",
         "references/craft-command-evidence.json": "ef17bcd29a107952220bea6356fc9fd4af724378093f6e1fcf312a0dd55896ec",
         "references/craft-methods.md": "2db6bd5b46b217eac4a98f1948595c6e6b3c8039c26d792826a0567b5ab29300",
         "references/craft-steps.json": "1f5753a6d6662d576461242c91105c7a6c39e87e2d2662b8974b654027e554ae",
+        "references/faq-deep.md": "f7ea4ce9af1f35eabc6a3fc6df27c7b4d0034638fdb8464f48bfe3d1d47e0446",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -68,10 +110,17 @@
       "name": "vectorcraft-svg-cleanup",
       "sha256": "0c2803997f3e3f695d5ab658591c5ad26c4ef668a2c5b09e8a6b5609c3637c3f",
       "files": {
-        "SKILL.md": "fac7b6425163a8e8ca33a385bb8b69a57eb10927b0c7767c769957f45b2a52f9",
+        "SKILL.md": "0c2803997f3e3f695d5ab658591c5ad26c4ef668a2c5b09e8a6b5609c3637c3f",
+        "examples/correction.json": "99b89aa2fb9a56061b5d1250db52a820c38ac8041863d07f5e843c4fb35ee390",
+        "examples/diagnosis.json": "e75195f465a91269ece084c83c96f419a8f066be4cb2d6b51f58890d1cdfe003",
+        "examples/handover.json": "b4529d26d2d9d53897f24c0f232090b9dfc96251ac7c6fa6857874d1ba6b1ac7",
+        "examples/recovery.json": "8db1f64cfeb370b289ee6f74a8529211e6d86d0efbf0eb6686fd3869628fdde4",
+        "examples/review.json": "2ff036523521741fadbf8c9ba738a7cb94750c92de67de0915faf4032c5267b7",
+        "references/anti-patterns.md": "fdb4cf6e97c8fbcba6f66f49b0160a229c6b7230716535221e0dbf7fb5da039c",
         "references/craft-command-evidence.json": "04a7213e3623746f8eb383ac10483f05d35e776263ced349958005eadbcb2fe4",
         "references/craft-methods.md": "101184045b9867ddbd6ab7c669b817a2fc304d42e106da55105c420c22616998",
         "references/craft-steps.json": "b4d133481e4da96ce4c0562ecd4a5eb00b6a4e895b93f4c5da98c77604c5563e",
+        "references/faq-deep.md": "7b55ce225c764cc510db079504d88e9dd73e550b18682bfaa6ac0165139fa88c",
         "references/workflow-sources.json": "0190eac813133204b7a0785f80eed7075c59654318c62aefedfcf8f6e1dd0cfb"
       }
     },
@@ -79,8 +128,15 @@
       "name": "vectorcraft-scenario-playbooks",
       "sha256": "35b84a2e0b13656343d44c3b982b8b0575ee924e521820037ed0bd0a31301d49",
       "files": {
-        "SKILL.md": "5a375563988d97115b497cd4f39aca74fb35388b87a6a739a0b597eda09d7232",
+        "SKILL.md": "35b84a2e0b13656343d44c3b982b8b0575ee924e521820037ed0bd0a31301d49",
+        "examples/correction.json": "f01a12ae3f7d9e1655551f45776dcf8f5893a8db8aefa7f905ba20de9f44e3ea",
+        "examples/diagnosis.json": "86228b3bc1324630698c1068665d05f0211c9691eaa4967bd1630856d7434e90",
+        "examples/handover.json": "9c89afa140c7d06510817019c4c39e969ac64d92e20329a41c11cac4527e437d",
+        "examples/recovery.json": "ec4dc055aa626147c9c5dfa06fe9d115801e7ea12d9e3ec4e7971c2ae0c885e6",
+        "examples/review.json": "2876a34fe3e8855d42a3d5b6cc9f329a0af1cc83bec732759c0f87a5c8c78422",
+        "references/anti-patterns.md": "5fcaff660a588840a4e1f075779cc05cf29728fe88ec1c1c79bc12b53cc76617",
         "references/command-evidence.json": "382d334e69df65ec11ea1c2497ed466d53c2001ee41b3e1fdccb69e6259d55f7",
+        "references/faq-deep.md": "8d44d608c1c739b37eab2492b9c02b767106f2346cdbb9d9a8fcde181820fddf",
         "references/market-adaptations.json": "f497142d7772ee1c1e30ef175dfa2af9f337c81754504363b2c2db7e32b1988d",
         "references/market-workflows.md": "7245f2c1962bd25f4e814b478baec7436d67a570327876d996d2b29ab1e8e35c",
         "references/recipes.json": "fa0927dd75565a14aca96eb724b640498c9041dbff823114187f942405675b75",
@@ -94,10 +150,17 @@
       "name": "vectorcraft-clipped-illustration",
       "sha256": "4a612970f4b02ca44061a7d60e2742aeccd6a513018947d663d894d057b15957",
       "files": {
-        "SKILL.md": "1a25eb638e0199c7fbd783e5ffccaaf87165cf827a13bed732665a3eb7467bef",
+        "SKILL.md": "4a612970f4b02ca44061a7d60e2742aeccd6a513018947d663d894d057b15957",
+        "examples/correction.json": "dbc27d75574c488916794d69c8024c7478dc2b5a99104a342f86cdb179397733",
+        "examples/diagnosis.json": "cbef3e4c3e36b4ee082dbbb15a29460dab1157ee23a27ccbb1c6bf3bafb59914",
+        "examples/handover.json": "6aff681f5c0f37f41a253afc4cf359d201ab6a55e0927d2d18d7211613cc35a8",
+        "examples/recovery.json": "69bcd9043875e3cdcd9b77f22212c31bcbe766951a6ef8d5a268d5f52e48d697",
+        "examples/review.json": "f17c55bf53f275b1fa363354e32069832fcd0e40d7f649a368cfb8acddc1832f",
+        "references/anti-patterns.md": "7ceebe1e4ce904f75038345b689a67e5de326ac3eb8c046c92264d05b558f34a",
         "references/craft-command-evidence.json": "b50f5566f3a00887663054d270596121707764a830ef947bf3f48b7bf1147d98",
         "references/craft-methods.md": "55da2a48bb7b868d99d824e81fc0988e99c4ffe7675f892311c8a5819b6c5fa5",
         "references/craft-steps.json": "a92b15f4229fbc25e36e6281c8e98ee60bce761afeb9bc081387dd515a64ada2",
+        "references/faq-deep.md": "00d4d1fc7ba64106df8b7d866d2406d8c92348450c06d9fce444bdabd15c483c",
         "references/workflow-sources.json": "1e41f070b10213af428a352af423eac7f08274d9c5303a8f3e67a0672cc6f05c"
       }
     },
@@ -105,10 +168,17 @@
       "name": "vectorcraft-sticker-grid",
       "sha256": "580a363475c57b56c79150208af171de3b8101e21e9519cb685e5e0dfc1534d8",
       "files": {
-        "SKILL.md": "da288a394074b9a6a60c7fdd3538ace001fd993eda03e77267145fc734312f17",
+        "SKILL.md": "580a363475c57b56c79150208af171de3b8101e21e9519cb685e5e0dfc1534d8",
+        "examples/correction.json": "f422065cc0ac8a4d491de0f8c1650cfaff1ab854b4b403c008013a096761eb01",
+        "examples/diagnosis.json": "428b29d87b1b145830c4ca41347110bb86ea32e51021e1ef36eadfd5dcd32c6e",
+        "examples/handover.json": "4ba9b0fd795feee0da97da3bc5a0b64a4d302035ca65ee6a49e4ffd7b5c13992",
+        "examples/recovery.json": "de461e0863486e32a52dd3923c1ed4bb62747f8a57c5afff2b74f341165c51ad",
+        "examples/review.json": "4d63c9349b4ddff790a1faab8de209062594693429c7fa3dd70cef062dbf4245",
+        "references/anti-patterns.md": "691d2114604b98aa52aab5d85adcc5a38c14bc65effaf227956814b27c39a441",
         "references/craft-command-evidence.json": "1865509aeaf77e4c19019a66c568d31c4bb75e67cc68af8e89aa54978aea9acb",
         "references/craft-methods.md": "c9865acf81ccd13be2001acd1d352eae0f6f9c65905084e02740ef4de4f3a6e5",
         "references/craft-steps.json": "47135eb9ae0dceb48a133b8df80565193af605840a99cf760f8e5eb1bcfdd9c2",
+        "references/faq-deep.md": "d021292b007c5729747456ed27920d557083dd141ae6a0237964ef1fe86c65b1",
         "references/workflow-sources.json": "f5c45897f68a926311fdbc098740a8edcd77f6efa25557fa7f10006d923301fb"
       }
     },
@@ -116,10 +186,17 @@
       "name": "vectorcraft-sticker-offset-border",
       "sha256": "2496c1e77f4a718f1810b8c18f9b14c007221d2aa49849b60eabc149e51a6d98",
       "files": {
-        "SKILL.md": "17bf1653c3aada8ce05644114a9ceed14fb9e03de0bf3253d0425f0d050e5050",
+        "SKILL.md": "2496c1e77f4a718f1810b8c18f9b14c007221d2aa49849b60eabc149e51a6d98",
+        "examples/correction.json": "f031f960e6d456167166d4b16b3e30790825aa40cf167cbaf9f06c568ba15947",
+        "examples/diagnosis.json": "f9266b3fbddcf1ba357d8cbe86e047c624a45ad97b63f490080ef5b91a5f00b1",
+        "examples/handover.json": "e341cfc5b883453970d5fc6dc65d9a131a02e8dfd308723099b80ff3e8da31ce",
+        "examples/recovery.json": "c70d4279d24d1e010b30ab8ae87323906202aba644fe8678646649b3fa903489",
+        "examples/review.json": "24bc9e0feba75a6343ad38f8b1ae84cb72901493f258a984f5638ddf9828b8df",
+        "references/anti-patterns.md": "969eced5d0f668fbb4cbc627b0526128c258adc7775b435713e0e2ef9be54015",
         "references/craft-command-evidence.json": "f4da45ad804a4590d6896cb39463610438d96f4d650971a4a2c36deecedc9e34",
         "references/craft-methods.md": "afcaae00a3f136dd03c7e64f0b462a7d7bbd18d82c8ca9fc37c37ffcf844be79",
         "references/craft-steps.json": "02bcc282a72720d6779b97825b8478542c9261d0aa60ac8f77e459b38fc70b08",
+        "references/faq-deep.md": "dc6e95ac864a5265023e6a4dc9159fe67dd8e2906a6325cb7679507686d83fc7",
         "references/workflow-sources.json": "bf602cf5996cd6163dcd83146bfbf18c2045cba126f6beb5749b75351428054d"
       }
     }

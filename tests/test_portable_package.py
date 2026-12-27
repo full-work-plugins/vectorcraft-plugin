@@ -101,6 +101,29 @@ class PortablePackageTests(unittest.TestCase):
         manifest.write_text(json.dumps(invalid))
         self.assertIn('invalid_candidate_inventory', self.verify().stderr)
 
+    def test_example_data_needs_structure_and_full_digest_coverage(self):
+        path = self.candidate()
+        sample = path.parent / 'examples/review.json'
+        sample.parent.mkdir()
+        sample.write_text(json.dumps(dict(request='复核画板', intent='检查', expected='名称一致', avoid='选错对象')))
+        manifest = self.package / 'scenario-candidates.json'
+        self.assertIn('candidate_file_inventory_mismatch', self.verify().stderr)
+        data = json.loads(manifest.read_text())
+        data['skills'][0]['files'] = {
+            p.relative_to(path.parent).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in path.parent.rglob('*') if p.is_file()
+        }
+        manifest.write_text(json.dumps(data))
+        self.assertEqual(self.verify().returncode, 0)
+        valid = sample.read_text()
+        sample.write_text(valid + ' ')
+        self.assertIn('candidate_digest_mismatch', self.verify().stderr)
+        sample.write_text('{}')
+        self.assertIn('invalid_candidate_example', self.verify().stderr)
+        sample.write_text(valid)
+        (sample.parent / 'unexpected.py').write_text('pass')
+        self.assertIn('unsupported_candidate_payload', self.verify().stderr)
+
     def test_candidate_references_need_a_complete_digest_inventory(self):
         path = self.candidate()
         reference = path.parent / 'references/workflow.json'

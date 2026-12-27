@@ -65,10 +65,18 @@ def verify(package: Path, lock_path: Path) -> dict:
             if not path.read_text().startswith('---\nname: ' + name + '\n'):
                 raise ValueError('invalid_candidate_skill')
             files = {p.relative_to(directory).as_posix(): p for p in directory.rglob('*') if p.is_file()}
-            references = set(files) - {'SKILL.md', 'agents/openai.yaml'}
-            if any(not rel.startswith('references/') or Path(rel).suffix not in {'.md', '.json'} for rel in references):
-                raise ValueError('unsupported_candidate_payload')
-            if references or 'files' in entry:
+            resources = set(files) - {'SKILL.md', 'agents/openai.yaml'}
+            for relative in sorted(resources):
+                if relative.startswith('references/') and Path(relative).suffix in {'.md', '.json'}:
+                    continue
+                # 示例仅允许单层、无执行入口的 JSON。与参考资料一起核对清单和逐文件摘要。
+                if not re.fullmatch(r'examples/[a-z0-9]+(?:-[a-z0-9]+)*[.]json', relative):
+                    raise ValueError('unsupported_candidate_payload')
+                sample = json.loads(files[relative].read_text(encoding='utf-8'))
+                if (not isinstance(sample, dict) or set(sample) != {'request', 'intent', 'expected', 'avoid'}
+                        or not all(isinstance(value, str) and value.strip() for value in sample.values())):
+                    raise ValueError('invalid_candidate_example')
+            if resources or 'files' in entry:
                 if not isinstance(entry.get('files'), dict) or set(entry['files']) != set(files):
                     raise ValueError('candidate_file_inventory_mismatch')
                 if any(hashlib.sha256(path.read_bytes()).hexdigest() != entry['files'][rel] for rel, path in files.items()):
